@@ -33,7 +33,7 @@ export default function CardImage(props : Props) {
         </CardDescription>
       </CardHeader>
       <CardFooter>
-        <Button className="w-full cursor-pointer">Read More</Button>
+        <Button className="w-full bg-indigo-500 hover:bg-indigo-700 cursor-pointer">Read More</Button>
       </CardFooter>
     </Card>
   )

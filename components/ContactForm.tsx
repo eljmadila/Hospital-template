@@ -12,14 +12,15 @@ import { Textarea } from "@/components/ui/textarea"
 
 export default function FieldDemo() {
   return (
-    <div className="w-full w-full m-30">
+    <div className="w-full w-full m-20">
       <form className="mx-auto max-w-md">
-        <FieldGroup>
+        <FieldGroup className="p-4">
           <FieldSet>
-            <FieldLegend>Contact Form</FieldLegend>
-            <FieldDescription>
-              All transactions are secure and encrypted
-            </FieldDescription>
+            <div className='w-full max-w-3xl pb-5 flex flex-col gap-3 justify-center items-center text-center'>
+                <h1 className='font-bold text-2xl text-center'>CONTACT <span className='text-blue-600'>FORM</span></h1>
+                <p className="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda voluptas magnam dolorum nulla doloremque.</p>
+            </div>
+
             <FieldGroup>
               <Field>
                 <FieldLabel htmlFor="checkout-7j9-card-name-43j">
@@ -60,7 +61,7 @@ export default function FieldDemo() {
             </FieldGroup>
           </FieldSet>
           <Field orientation="horizontal">
-            <Button type="submit">Send Message</Button>
+            <Button type="submit" className="bg-indigo-500 hover:bg-indigo-700 cursor-pointer">Send Message</Button>
           </Field>
         </FieldGroup>
       </form>

@@ -3,6 +3,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import { HiMenu, HiX } from "react-icons/hi"
+import { FaSearch } from "react-icons/fa";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -33,8 +34,8 @@ function Navbar() {
                 ))}
             </ul>
             <Link href={'/form'}>
-                <button className="bg-blue-600 hover:bg-blue-800 transition-colors duration-300 text-white px-5 py-2 text-sm font-medium rounded cursor-pointer">
-                    Register
+                <button className="bg-blue-600 hover:bg-blue-800 transition-colors duration-300 text-white p-3 text-sm font-medium rounded-full cursor-pointer">
+                    <FaSearch />
                 </button>
             </Link>
         </nav>
@@ -62,8 +63,8 @@ function Navbar() {
                     </Link>
                 ))}
                 <Link href={'/form'}>
-                    <button className="bg-blue-600 hover:bg-blue-800 transition-colors duration-300 text-white px-6 py-2 text-sm font-medium rounded cursor-pointer">
-                        Register
+                    <button className="bg-blue-600 hover:bg-blue-800 transition-colors duration-300 text-white p-2 text-sm font-medium rounded-full cursor-pointer">
+                        <FaSearch />
                     </button>
                 </Link>
             </div>

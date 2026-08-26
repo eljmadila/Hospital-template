@@ -27,7 +27,7 @@ function ContactPage() {
              </div>
              <div>
                <h3 className="font-bold text-slate-800">Emergency Call</h3>
-               <p className="text-slate-600">+1 (800) 123-4567</p>
+               <p className="text-slate-600">+254 800 123 567</p>
              </div>
           </div>
 
@@ -52,7 +52,7 @@ function ContactPage() {
           </div>
         </div>
         
-        <div className="bg-white p-8 rounded-xl shadow-lg border border-slate-100">
+        <div className="flex bg-white rounded-xl shadow-lg border border-slate-100">
           <ContactForm />
         </div>
       </div>

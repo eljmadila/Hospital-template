@@ -15,7 +15,6 @@ function RegisterPage() {
         <div className="bg-white p-8 rounded-xl shadow-md border border-slate-200 w-full max-w-2xl">
           <h2 className="text-2xl font-bold text-center text-blue-900 mb-2">Create an Account</h2>
           <p className="text-slate-500 text-center mb-8">Fill in your details below to get started</p>
-          <ContactForm />
         </div>
       </div>
     </div>
