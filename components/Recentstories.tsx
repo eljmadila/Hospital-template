@@ -9,7 +9,7 @@ function Recentstories() {
             <h1 className='font-bold text-2xl'>RECENT <span className='text-blue-600'>STORIES</span></h1>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda voluptas magnam dolorum nulla doloremque, cum rerum ex quibusdam quas unde laudantium facilis asperiores architecto consectetur explicabo consequatur ipsam autem eos.</p>
         </div>
-        <div className='w-full max-w-6xl px-4 flex flex-col md:flex-row justify-center items-center gap-8 md:gap-5'>
+        <div className='w-full max-w-6xl px-4 flex flex-col lg:flex-row justify-center items-center gap-8 md:gap-5'>
           <CardImage title='Living Big in Tiny Houses' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda voluptas magnam dolorum nulla doloremque, cum rerum ex quibusdam quas unde laudantium facilis asperiores architecto consectetur explicabo consequatur ipsam autem eos.'/>
           <CardImage title='Living Big in Tiny Houses' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda voluptas magnam dolorum nulla doloremque, cum rerum ex quibusdam quas unde laudantium facilis asperiores architecto consectetur explicabo consequatur ipsam autem eos.'/>
           <CardImage title='Living Big in Tiny Houses' description='Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda voluptas magnam dolorum nulla doloremque, cum rerum ex quibusdam quas unde laudantium facilis asperiores architecto consectetur explicabo consequatur ipsam autem eos.'/>

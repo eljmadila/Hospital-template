@@ -34,6 +34,7 @@ export default function CarouselSpacing() {
                 <Card className="overflow-hidden border-none shadow-md hover:shadow-xl transition-shadow duration-300 rounded-2xl bg-white dark:bg-neutral-900">
                   <CardContent className="flex flex-col items-center justify-center p-0">
                     <div className="relative w-full aspect-square overflow-hidden">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={team.image}
                         alt={team.name}

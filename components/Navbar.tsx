@@ -3,23 +3,24 @@
 import { useState } from "react"
 import Link from "next/link"
 import { HiMenu, HiX } from "react-icons/hi"
-import { FaSearch } from "react-icons/fa";
+import { FaSearch, FaTimes } from "react-icons/fa";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
+  const [isSearch, setIsSearch] = useState(false)
 
   const links = [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Services", href: "/services" },
     { label: "Blog", href: "/blog" },
-    { label: "Inscription", href: "/form" },
+    { label: "Consultation", href: "/form" },
     { label: "Contact", href: "/contact" },
   ]
 
   return (
     <div className="relative z-50 flex justify-between items-center px-6 md:px-12 py-5 shadow-sm bg-white">
-        <h1 className="font-bold text-2xl">Hospital</h1>
+        <h1 className="font-bold text-2xl dark:text-white">Hospital</h1>
 
         {/* Desktop nav */}
         <nav className="hidden lg:flex items-center gap-8">
@@ -33,12 +34,40 @@ function Navbar() {
                     </li>
                 ))}
             </ul>
-            <Link href={'/form'}>
-                <button className="bg-blue-600 hover:bg-blue-800 transition-colors duration-300 text-white p-3 text-sm font-medium rounded-full cursor-pointer">
-                    <FaSearch />
-                </button>
-            </Link>
+
+            <button 
+                onClick={() => setIsSearch((prev) => !prev)}
+                className="bg-blue-600 hover:bg-blue-800 transition-colors duration-300 ease text-white p-3 text-sm font-medium rounded-full cursor-pointer">
+                <FaSearch />
+            </button>
         </nav>
+
+        {/* Search dropdown — toujours monté, transition via classes conditionnelles */}
+        <div
+            className={`absolute w-full h-50 top-0 left-0 bg-white dark:bg-black shadow-md flex items-center justify-center transition-all duration-300 ease-in-out ${
+                isSearch
+                    ? 'opacity-100 translate-y-0 pointer-events-auto'
+                    : 'opacity-0 -translate-y-4 pointer-events-none'
+            }`}
+        >
+            <button
+                onClick={() => setIsSearch((prev) => !prev)}
+                className="absolute top-5 right-5 bg-blue-600 hover:bg-blue-800 transition-colors duration-300 text-white p-3 text-sm font-medium rounded-full cursor-pointer"
+            >
+                <FaTimes />
+            </button>
+            
+            <form className="flex gap-1 border border-b-2 border-b-indigo-300 p-3">
+                <input 
+                    type="text"
+                    placeholder="Search here..."
+                    className="outline-none"
+                />
+                <button className="text-indigo-300 hover:text-indigo-500 transition-all duration-300 cursor-pointer">
+                    SEARCH
+                </button>
+            </form>
+        </div>
 
         {/* Mobile menu button */}
         <button
@@ -62,11 +91,12 @@ function Navbar() {
                         {link.label}
                     </Link>
                 ))}
-                <Link href={'/form'}>
-                    <button className="bg-blue-600 hover:bg-blue-800 transition-colors duration-300 text-white p-2 text-sm font-medium rounded-full cursor-pointer">
-                        <FaSearch />
+                <div className="relative flex justify-center gap-2">
+                    <input type="text" placeholder="Search here..." className="border rounded-lg text-[15px] p-1" />
+                    <button className="absolute text-blue-500 p-2 right-0 text-sm font-medium rounded-full cursor-pointer">
+                        <FaSearch size={15}/>
                     </button>
-                </Link>
+                </div>
             </div>
         )}
     </div>

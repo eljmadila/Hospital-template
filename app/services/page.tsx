@@ -11,7 +11,7 @@ function ServicesPage() {
         </p>
       </section>
       
-      <div className="py-12 bg-white">
+      <div className="py-12 bg-card">
         <Services />
       </div>
     </div>

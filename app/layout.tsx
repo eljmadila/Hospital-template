@@ -33,7 +33,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Navbar />
         {children}
         <Backtotop />
-        <ToggleBtn />
         <Footer />
       </body>
     </html>

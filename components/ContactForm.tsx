@@ -1,10 +1,8 @@
 import { Button } from "@/components/ui/button"
 import {
   Field,
-  FieldDescription,
   FieldGroup,
   FieldLabel,
-  FieldLegend,
   FieldSet,
 } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
@@ -12,7 +10,7 @@ import { Textarea } from "@/components/ui/textarea"
 
 export default function FieldDemo() {
   return (
-    <div className="w-full w-full m-20">
+    <div className="w-full m-4 md:m-6 lg:m-20">
       <form className="mx-auto max-w-md">
         <FieldGroup className="p-4">
           <FieldSet>

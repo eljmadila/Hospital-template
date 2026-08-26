@@ -11,7 +11,7 @@ function BlogPage() {
         </p>
       </section>
 
-      <div className="py-12 bg-white">
+      <div className="py-12 bg-card">
         <Recentstories />
       </div>
     </div>

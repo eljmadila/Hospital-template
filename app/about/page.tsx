@@ -20,7 +20,7 @@ function AboutPage() {
       </div>
       
       {/* Additional Components */}
-      <div className="py-12 bg-white">
+      <div className="py-12 bg-card">
         <Stats />
       </div>
       <div className="py-12 bg-zinc-50 flex justify-center">

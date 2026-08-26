@@ -1,5 +1,5 @@
 import { IconType } from "react-icons"
-import { MdSecurity, MdLocalHospital, MdOutlineHealthAndSafety } from "react-icons/md"
+import { MdSecurity } from "react-icons/md"
 import { FaAmbulance, FaUserMd, FaHeartbeat, FaFlask, FaWheelchair } from "react-icons/fa"
 
 interface Services {

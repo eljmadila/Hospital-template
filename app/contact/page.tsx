@@ -15,44 +15,44 @@ function ContactPage() {
       <div className="container mx-auto py-16 px-6 grid md:grid-cols-2 gap-12 items-start">
         <div className="flex flex-col gap-8">
           <div>
-            <h2 className="text-3xl font-bold text-blue-900 mb-6">We're Here to Help</h2>
-            <p className="text-slate-600 mb-8">
+            <h2 className="text-3xl font-bold text-primary mb-6">We&apos;re Here to Help</h2>
+            <p className="text-muted-foreground mb-8">
               Whether you have a medical inquiry, need to schedule an appointment, or have questions about our services, our dedicated staff is ready to assist you.
             </p>
           </div>
           
-          <div className="flex items-center gap-4 p-6 bg-white rounded-lg shadow-sm border border-slate-100">
+          <div className="flex items-center gap-4 p-6 bg-card rounded-lg shadow-sm border border-border">
              <div className="bg-teal-500 text-white p-4 rounded-full">
                <FaPhoneAlt size={24} />
              </div>
              <div>
-               <h3 className="font-bold text-slate-800">Emergency Call</h3>
-               <p className="text-slate-600">+254 800 123 567</p>
+               <h3 className="font-bold text-foreground">Emergency Call</h3>
+               <p className="text-muted-foreground">+254 800 123 567</p>
              </div>
           </div>
 
-          <div className="flex items-center gap-4 p-6 bg-white rounded-lg shadow-sm border border-slate-100">
+          <div className="flex items-center gap-4 p-6 bg-card rounded-lg shadow-sm border border-border">
              <div className="bg-teal-500 text-white p-4 rounded-full">
                <FaEnvelope size={24} />
              </div>
              <div>
-               <h3 className="font-bold text-slate-800">Email Address</h3>
-               <p className="text-slate-600">contact@hospital.com</p>
+               <h3 className="font-bold text-foreground">Email Address</h3>
+               <p className="text-muted-foreground">contact@hospital.com</p>
              </div>
           </div>
           
-          <div className="flex items-center gap-4 p-6 bg-white rounded-lg shadow-sm border border-slate-100">
+          <div className="flex items-center gap-4 p-6 bg-card rounded-lg shadow-sm border border-border">
              <div className="bg-teal-500 text-white p-4 rounded-full">
                <FaMapMarkerAlt size={24} />
              </div>
              <div>
-               <h3 className="font-bold text-slate-800">Location</h3>
-               <p className="text-slate-600">123 Health Ave, Medical City</p>
+               <h3 className="font-bold text-foreground">Location</h3>
+               <p className="text-muted-foreground">123 Health Ave, Medical City</p>
              </div>
           </div>
         </div>
         
-        <div className="flex bg-white rounded-xl shadow-lg border border-slate-100">
+        <div className="flex bg-card rounded-xl shadow-lg border border-border">
           <ContactForm />
         </div>
       </div>

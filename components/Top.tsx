@@ -1,6 +1,6 @@
 'use client'
 
-import Link from "next/link"
+
 import { CiMail } from "react-icons/ci";
 import { IoIosPhonePortrait } from "react-icons/io";
 
