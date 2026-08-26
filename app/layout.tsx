@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
 import Navbar from "@/components/Navbar";
-import ToggleBtn from "@/components/ToggleBtn"
 import Footer from "@/components/Footer"
 import Backtotop from "@/components/Backtotop"
 import Top from "@/components/Top"
